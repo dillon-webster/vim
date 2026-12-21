@@ -1,0 +1,157 @@
+# Vim Notes
+
+## Visual Mode
+
+| Key       | Action                  |
+| --------- | ----------------------- |
+| `Shift+v` | Enter visual line mode  |
+| `Ctrl+v`  | Enter visual block mode |
+| `Shift+<` | De-indent selection     |
+| `Shift+>` | Indent selection        |
+
+## Navigation
+
+| Key                 | Action                                 |
+| ------------------- | -------------------------------------- |
+| `{`                 | Move up a block                        |
+| `}`                 | Move down a block                      |
+| `^`                 | Beginning of line                      |
+| `$`                 | End of line                            |
+| `f<char>`           | Find character on line                 |
+| `H` / `L`           | Switch tabs                            |
+| `zz`                | Bring current line to middle of screen |
+| `gg`                | Go to top of file                      |
+| `G`                 | Go to bottom of file                   |
+| `<number>G`         | Jump to line number                    |
+| `<number>k` / `<number>j` | Jump up / down to line (relative line nums) |
+| `Ctrl+d`            | Scroll half page down                  |
+| `Ctrl+u`            | Scroll half page up                    |
+| `%`                 | Jump to matching bracket               |
+| `Ctrl+o` / `Ctrl+i` | Navigate jump history (back / forward) |
+
+## Editing
+
+| Key              | Action                            |
+| ---------------- | --------------------------------- |
+| `x`              | Delete character under cursor     |
+| `r<char>`        | Replace character under cursor    |
+| `S`              | Replace whole line                |
+| `D`              | Delete from cursor to end of line |
+| `cw`             | Change word                       |
+| `Capital O`      | Insert new line above             |
+| `Y`              | Copy whole line                   |
+| `<number>p`      | Paste multiple times (e.g. `3p`)  |
+| `Ctrl+v + $ + y` | Copy from cursor to end of line   |
+| `u`              | Undo                              |
+| `Ctrl+r`         | Redo                              |
+| `.`              | Repeat last action                |
+
+## Text Objects
+
+Text objects work with `d` (delete), `c` (change), and `y` (yank).
+
+| Key           | Action                                           |
+| ------------- | ------------------------------------------------ |
+| `di(`         | Delete inside `()`                               |
+| `p`           | Paste inside `()` after `di(`                    |
+| `diw` / `daw` | Delete inner word / around word (includes space) |
+| `ci"` / `di"` | Change / delete inside quotes                    |
+| `cit` / `dit` | Change / delete inside HTML tag                  |
+| `ci(` / `ci{` | Change inside parens / curly braces              |
+
+## Marks
+
+| Key         | Action                   |
+| ----------- | ------------------------ |
+| `m<letter>` | Set mark at current line |
+| `'<letter>` | Jump back to mark        |
+
+## Commenting Out Code
+
+| Key       | Action                                      |
+| --------- | ------------------------------------------- |
+| `Space+/` | Toggle comment on current line or selection |
+
+For multiple lines: select with `Shift+v`, then `Space+/`.
+
+## Folding
+
+| Key  | Action                                     |
+| ---- | ------------------------------------------ |
+| `zf` | Fold selection (use with visual line mode) |
+
+## Macros
+
+1. Press `q` then a letter (e.g. `qa`) to start recording
+2. Perform your actions
+3. Press `q` to stop
+4. Press `@<letter>` to replay
+
+## Incrementing Numbers
+
+To increment all numbers on a line by 1:
+
+1. `V` — select line in visual line mode
+2. `g Ctrl+a` — increment all numbers on the line
+
+## Files & Tabs
+
+| Key             | Action                                        |
+| --------------- | --------------------------------------------- |
+| `Space+e`       | Open file explorer                            |
+| `e: <filename>` | Open file                                     |
+| `a`             | Create a file (when inside the file explorer) |
+| `d`             | Delete a file (when inside the file explorer) |
+| `H`             | Show hidden files (when inside file explorer) |
+| `Space+c`       | Close a tab                                   |
+
+## Search & Replace
+
+| Key              | Action                          |
+| ---------------- | ------------------------------- |
+| `/pattern`       | Search forward                  |
+| `n` / `N`        | Next / previous match           |
+| `*`              | Search for word under cursor    |
+| `:noh`           | Clear search highlight          |
+| `:%s/old/new/g`  | Replace all occurrences in file |
+| `:%s/old/new/gc` | Replace with confirmation       |
+
+### Replace Within a Visual Selection
+
+1. Select lines with `Shift+v`
+2. Press `:` — Vim will show `'<,'>`
+3. Type `s/old/new/g` and hit Enter
+
+## Vim Splits
+
+| Key              | Action                               |
+| ---------------- | ------------------------------------ |
+| `:vsplit`        | Split vertically                     |
+| `:split`         | Split horizontally                   |
+| `Ctrl+w+w`       | Cycle between splits                 |
+| `Ctrl+w+h/j/k/l` | Navigate splits (left/down/up/right) |
+
+## Running Files from Vim
+
+```
+:!node %       " Run JS/TS file
+:!python %     " Run Python file
+```
+
+---
+
+# iTerm2 Notes
+
+## Splits & Tabs
+
+| Key           | Action             |
+| ------------- | ------------------ |
+| `Cmd+Shift+D` | Split horizontally |
+| Arrow keys    | Resize tabs        |
+
+## Useful Commands
+
+```bash
+clear && python <file_name>   # Clear and run Python file
+ls -lh                        # List files with details
+```
