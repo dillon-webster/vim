@@ -1,13 +1,47 @@
 # Vim Notes
 
-## Visual Mode
+## Modes at a Glance
 
-| Key       | Action                  |
-| --------- | ----------------------- |
-| `Shift+v` | Enter visual line mode  |
-| `Ctrl+v`  | Enter visual block mode |
-| `Shift+<` | De-indent selection     |
-| `Shift+>` | Indent selection        |
+| Mode       | What it's for           | Enter with               | Status line shows |
+| ---------- | ----------------------- | ------------------------ | ----------------- |
+| **NORMAL** | Moving and running keys | `Esc`                    | (nothing) or `NORMAL` |
+| **INSERT** | Typing text             | `i`, `a`, `o`            | `-- INSERT --`    |
+| **VISUAL** | Selecting text          | `v`, `Shift+v`, `Ctrl+v` | `-- VISUAL --`    |
+
+**Lost? Press `Esc` to get back to NORMAL mode.**
+
+## INSERT Mode (typing text)
+
+| Key         | Action                            |
+| ----------- | --------------------------------- |
+| `i`         | Insert before cursor              |
+| `a`         | Insert after cursor               |
+| `Shift+i`   | Insert at start of line           |
+| `Shift+a`   | Insert at end of line             |
+| `o`         | Insert new line below             |
+| `Capital O` | Insert new line above             |
+| `Esc`       | **Exit** back to NORMAL mode      |
+
+## VISUAL Mode (selecting text)
+
+**Enter:**
+
+| Key       | Action                                       |
+| --------- | -------------------------------------------- |
+| `v`       | Enter visual mode (select by character)      |
+| `Shift+v` | Enter visual line mode (select whole lines)  |
+| `Ctrl+v`  | Enter visual block mode (select a column)    |
+
+**Then, with text selected:**
+
+| Key       | Action                       |
+| --------- | ---------------------------- |
+| `y`       | Copy selection               |
+| `d`       | Delete selection             |
+| `c`       | Replace selection (goes to INSERT mode) |
+| `Shift+<` | De-indent selection          |
+| `Shift+>` | Indent selection             |
+| `Esc`     | **Exit** back to NORMAL mode |
 
 ## Navigation
 
@@ -38,7 +72,6 @@
 | `S`              | Replace whole line                |
 | `D`              | Delete from cursor to end of line |
 | `cw`             | Change word                       |
-| `Capital O`      | Insert new line above             |
 | `Y`              | Copy whole line                   |
 | `<number>p`      | Paste multiple times (e.g. `3p`)  |
 | `Ctrl+v + $ + y` | Copy from cursor to end of line   |
