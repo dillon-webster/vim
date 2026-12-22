@@ -131,14 +131,62 @@ To increment all numbers on a line by 1:
 
 ## Files & Tabs
 
-| Key             | Action                                        |
-| --------------- | --------------------------------------------- |
-| `Space+e`       | Open file explorer                            |
-| `e: <filename>` | Open file                                     |
-| `a`             | Create a file (when inside the file explorer) |
-| `d`             | Delete a file (when inside the file explorer) |
-| `H`             | Show hidden files (when inside file explorer) |
-| `Space+c`       | Close a tab                                   |
+| Key             | Action                     |
+| --------------- | -------------------------- |
+| `Space+e`       | Open / close file explorer |
+| `:e <filename>` | Open file                  |
+| `Space+c`       | Close a tab                |
+
+## File Explorer (Neo-tree)
+
+These keys work while the cursor is inside the explorer. Press `?` there to see every shortcut.
+
+### Move Around
+
+| Key         | Action                              |
+| ----------- | ----------------------------------- |
+| `Space+o`   | Jump between explorer and file      |
+| `j` / `k`   | Move down / up                      |
+| `l`         | Expand folder or open file          |
+| `h`         | Collapse folder or go to its parent |
+| `z`         | Collapse all folders                |
+| `Backspace` | Go up one directory                 |
+| `.`         | Make current folder the root        |
+| `q`         | Close the explorer                  |
+
+### Open Files
+
+| Key     | Action                   |
+| ------- | ------------------------ |
+| `Enter` | Open                     |
+| `s`     | Open in vertical split   |
+| `S`     | Open in horizontal split |
+| `t`     | Open in new tab          |
+| `P`     | Toggle preview           |
+| `O`     | Open in default Mac app  |
+
+### Change Files
+
+| Key             | Action                                         |
+| --------------- | ---------------------------------------------- |
+| `a`             | Create a file (end name with `/` for a folder) |
+| `A`             | Create a folder                                |
+| `r`             | Rename                                         |
+| `d`             | Delete                                         |
+| `y` / `x` / `p` | Copy / cut / paste file                        |
+| `c` / `m`       | Copy / move to a path you type                 |
+| `Y`             | Copy file name or path to clipboard            |
+
+### Find & View
+
+| Key         | Action                                      |
+| ----------- | ------------------------------------------- |
+| `/`         | Search for a file                           |
+| `Ctrl+x`    | Clear filter                                |
+| `H`         | Show / hide hidden files                    |
+| `[g` / `]g` | Previous / next git-changed file            |
+| `<` / `>`   | Switch between Files, Buffers and Git views |
+| `R`         | Refresh                                     |
 
 ## Search & Replace
 
