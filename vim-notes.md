@@ -47,6 +47,8 @@
 
 | Key                 | Action                                 |
 | ------------------- | -------------------------------------- |
+| `j` / `k`           | Move down / up a line                  |
+| `h` / `l`           | Move left / right a character          |
 | `{`                 | Move up a block                        |
 | `}`                 | Move down a block                      |
 | `^`                 | Beginning of line                      |
